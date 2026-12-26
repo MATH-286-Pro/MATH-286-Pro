@@ -40,14 +40,14 @@
 <!--START_SECTION:waka-->
 
 ```rust
-From: 09 October 2024 - To: 23 December 2026
+From: 09 October 2024 - To: 24 December 2026
 
-Total Time: 2,846 hrs 22 mins
+Total Time: 2,847 hrs 46 mins
 
-Python                             1,839 hrs 8 mins      >>>>>>>>>>>>>>>----------   61.99 %
-Markdown                           261 hrs 34 mins       >>-----------------------   08.82 %
+Python                             1,839 hrs 16 mins     >>>>>>>>>>>>>>>----------   61.95 %
+Markdown                           262 hrs 49 mins       >>-----------------------   08.85 %
 Bash                               201 hrs 34 mins       >>-----------------------   06.79 %
-Other                              120 hrs 20 mins       >------------------------   04.06 %
+Other                              121 hrs 10 mins       >------------------------   04.08 %
 ```
 
 <!--END_SECTION:waka-->
